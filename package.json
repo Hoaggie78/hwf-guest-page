@@ -1,0 +1,28 @@
+{
+  "name": "hwf-guest-page",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Guest Page: a free Hoagie Work Force tool.",
+  "scripts": {
+    "test": "node --test tests/",
+    "bundle": "node tools/bundle.js",
+    "build-ai": "node tools/build_ai.js",
+    "demo": "node tools/make_demo.js"
+  },
+  "hwf": {
+    "title": "Guest Page",
+    "gsName": "GuestPage.gs",
+    "bundle": [
+      "GuestCore.js",
+      "Sample.js",
+      "Sheet.js"
+    ],
+    "menu": [
+      "setUp",
+      "checkSheet",
+      "showSiteCode",
+      "loadSampleData"
+    ]
+  },
+  "license": "MIT"
+}

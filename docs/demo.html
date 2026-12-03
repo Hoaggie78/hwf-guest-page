@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Guest guide</title>
+  <link rel="stylesheet" href="style.css">
+  <script>window.SITE = { sheetId: "demo" };
+window.DEMO_TABS = {"Info":"\"Field\",\"Value\"\n\"Property name\",\"Redwood Hollow Cottage (sample)\"\n\"Welcome line\",\"Welcome! Everything you need for your stay is on this page.\"\n\"Address\",\"500 Example Ln, Arcata, CA 95521\"\n\"Host name\",\"Jess\"\n\"Host phone\",\"(707) 555-0177\"\n\"Check-in time\",\"After 3 pm\"\n\"Check-out time\",\"By 11 am\"\n\"Wi-Fi name\",\"RedwoodHollow-Guest\"\n\"Wi-Fi password\",\"bananaslug2026\"\n\"Parking\",\"Driveway, left side. One car, please.\"\n\"Emergency\",\"Call 911. Nearest hospital: Mad River Community Hospital, 3800 Janes Rd, Arcata. Fuse box: laundry closet.\"","Steps":"\"When\",\"Step\",\"Detail\"\n\"Arriving\",\"Park in the driveway\",\"Left side, behind the blue truck.\"\n\"Arriving\",\"Let yourself in\",\"The front door has a keypad. Your code is in your booking app messages.\"\n\"Arriving\",\"Heat\",\"The wall heater is in the hallway: turn the dial to 68.\"\n\"Leaving\",\"Strip the beds\",\"Leave sheets and towels in the bathroom basket.\"\n\"Leaving\",\"Dishes\",\"Run the dishwasher, no need to empty it.\"\n\"Leaving\",\"Lock up\",\"Press the lock button on the keypad on your way out.\"","Rules":"\"Rule\"\n\"Quiet hours 10 pm to 7 am: the neighbors are early birds.\"\n\"No smoking anywhere on the property.\"\n\"Well-behaved dogs welcome: please keep them off the beds.\"\n\"Trash and recycling bins are by the side gate.\"","Picks":"\"Category\",\"Name\",\"Why we love it\",\"Link\"\n\"Coffee & breakfast\",\"Driftwood Café (sample)\",\"Chowder, pie and the best latte in town\",\"\"\n\"Walks\",\"Arcata Community Forest\",\"Redwood trails 5 minutes away\",\"https://www.cityofarcata.org/\"\n\"Walks\",\"Arcata Marsh\",\"Flat loop, great for birds at sunset\",\"\"\n\"Beaches\",\"Moonstone Beach\",\"Tide pools at low tide, 20 minutes north\",\"\"\n\"Rainy day\",\"Arcata Plaza\",\"Farmers market on Saturdays, bookstores and cafés\",\"\"","FAQ":"\"Question\",\"Answer\"\n\"Is there a washer and dryer?\",\"Yes, in the laundry closet off the kitchen. Detergent is on the shelf.\"\n\"Can we check in early?\",\"Text Jess the day before. We'll do our best.\"\n\"Where are extra blankets?\",\"The cedar chest at the foot of the bed.\""};
+window.fetch = function (u) { var t = decodeURIComponent(String(u).split("sheet=")[1]); return Promise.resolve({ ok: true, text: function () { return Promise.resolve(window.DEMO_TABS[t]); } }); };</script>
+  <script src="guest.js"></script>
+</head>
+<body>
+  <p style="margin:0;padding:8px;text-align:center;background:#2f6f4e;color:#fff;font:14px system-ui">Demo with a made-up cottage. <a style="color:#fff" href="https://github.com/Hoaggie78/hwf-guest-page">Get this page free</a></p>
+  <header class="top">
+    <h1 id="name">Welcome</h1>
+    <p id="welcome" class="welcome">Loading your guest guide…</p>
+    <div id="facts" class="facts"></div>
+    <nav id="host" class="actions" aria-label="Contact your host"></nav>
+  </header>
+  <main>
+    <section><h2>Arriving</h2><ol id="arriving" class="steps"></ol></section>
+    <section><h2>House rules</h2><ul id="rules" class="rules"></ul></section>
+    <section><h2>Our local picks</h2><div id="picks"></div></section>
+    <section><h2>Questions</h2><div id="faq"></div></section>
+    <section><h2>Checking out</h2><ol id="leaving" class="steps"></ol></section>
+    <section class="emergency"><h2>Emergency</h2><p id="emergency"></p></section>
+  </main>
+  <footer><p>Guest guide made with a free template from <a href="https://hoagieworkforce.com">Hoagie Work Force</a></p></footer>
+</body>
+</html>
